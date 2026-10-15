@@ -3314,7 +3314,13 @@ Downloader
 
 - [Homebrew](https://brew.sh/): Another Package Manager for macOS.
   - [Xcode Releases](https://developer.apple.com/support/xcode/) + [Additional tools](https://developer.apple.com/download/all/?q=16.2)
-  - install Homebrew on macOS:
+  - Install brew for intel mac:
+    [brew v6.0.22](https://github.com/Homebrew/brew/releases/tag/6.0.22)
+    ```
+    brew update
+    pkgutil --pkg-info=com.apple.pkg.CLTools_Executables | grep version | awk '{print $2}' || xcode-select --install
+    ```
+  - Install brew for arm mac:
     ```
     /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
     ```
@@ -3637,7 +3643,7 @@ Streaming
 
 - [OBS Studio](https://github.com/obsproject/obs-studio/releases): free and open source software for video recording and live streaming. + [DroidCam OBS Plugins](https://droidcam.app/obs/#): connect your phone and get high quality audio & video directly into OBS Studio, just like a regular camera
 - [IriunWebcam](https://iriun.com/) : use your Android phone as a wireless webcam
-- [scrcpy](https://github.com/Genymobile/scrcpy/releases): Display and control your Android device
+- [scrcpy](https://github.com/Genymobile/scrcpy): Display and control your Android device
   ```
   scrcpy --audio-source=playback -S #--new-display=1920x1080 #-r file.mkv
   ```

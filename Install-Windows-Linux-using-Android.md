@@ -152,7 +152,8 @@ Emulator
 - [OSX-Hyper-V](https://github.com/Qonfused/OSX-Hyper-V): OpenCore configuration for running macOS on Windows Hyper-V. + [MacHyperVSupport](https://github.com/acidanthera/MacHyperVSupport): Hyper-V integration support for macOS.
 - [BlueStacks](https://www.bluestacks.com/download.html): World's #1 Android Emulator.
 - [WSL](https://github.com/microsoft/WSL/releases): Run Linux Commands (bash) on Windows. Enable `Hyper-V`, `Virtual Machine Platform` & `Windows Subsystem for Linux` from `Turn Windows features on or off` then run following Commands to update WSL: ~`wsl --update`. check Unix shell (bash) is currently runing or not, open WSL and type following commands: ~`echo $0`
-- [Dolphin Emulator](https://dolphin-emu.org/download/): emulator for two recent Nintendo video game(GameCube and Wii) consoles
+- [Dolphin Emulator](https://dolphin-emu.org/download/): emulator for two recent Nintendo video game(GameCube and Wii) consoles.
+- [shadPS4](https://github.com/shadps4-emu/shadPS4/releases): PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++.
 
 Entertainment
 
@@ -178,6 +179,7 @@ IDE
 - [VS Code](https://code.visualstudio.com/): powerfull ide
 - [vscodium](https://github.com/VSCodium/vscodium/releases): VS Code without MS branding/telemetry/licensing
 - [IntelliJ IDEA Community Edition](https://github.com/JetBrains/intellij-community/releases): The IDE for Java and Kotlin enthusiasts.
+- [OpenIDEA](https://github.com/l0ng-ai/openidea/releases): IntelliJ IDEA rebuilt in Rust.
 - [MarkdownMonster](https://github.com/RickStrahl/MarkdownMonster/releases): An extensible Markdown Editor, Viewer for Windows.
 - [MarkText](https://github.com/marktext/marktext/releases): A simple and elegant cross-platfrom markdown editor
 
@@ -187,7 +189,9 @@ Lifestyle
 
 Music
 
-- [YouTube Music](https://github.com/th-ch/youtube-music): YouTube Music Desktop App bundled with custom plugins (and built-in ad blocker / downloader)
+- [ytm-rs](https://github.com/grapedjuice/ytm-rs/releases): Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust.
+- [Metrolist KMP](https://github.com/MetrolistGroup/Metrolist): Material Design YouTube Music client for Android, iOS and desktop.
+- [YouTube Music](https://github.com/th-ch/pear-desktop/releases/latest): (`Adblocker` plugin rename to `Do Not Track` and disabled by default) YouTube Music Desktop App bundled with custom plugins (and built-in ad blocker / downloader)
 - [spotube](https://github.com/KRTirtho/spotube/releases): Open source Spotify client
 
 Navigation
@@ -229,6 +233,7 @@ Player
 
 Productivity
 
+- [ArtCraft](https://github.com/storytold): Open Source Creativity Tools.
 - [Super Productivity](https://apps.microsoft.com/detail/9nhfvg8361tw): Free and open source advanced todo list app.
 - [Microsoft PowerToys](https://apps.microsoft.com/store/detail/XP89DCGQ3K6VLD?ocid=pdpshare): Windows system utilities to maximize productivity
 - [Microsoft Office 365](https://github.com/arghya339/some-stupid-thing/blob/main/Install%20Windows/Install-Windows-Linux-using-Android.md#activate-microsoft-office-365-for-free)
@@ -262,10 +267,12 @@ Streaming
 
 Tools
 
+- [Wireless Battery Monitor](https://apps.microsoft.com/detail/9ppqsm84xtjl): Show live battery percentage on the Windows taskbar for Bluetooth & 2.4GHz wireless mice, headsets, keyboards, earbuds, and controllers.
 - [pot-desktop](https://github.com/pot-app/pot-desktop/releases): cross-platform software for text translation and recognition.
 
 Utilities
 
+- [hop](https://github.com/Arjun-Ingole/hop/releases): A Windows app that installs Linux alongside Windows without a USB stick.
 - [Rufus](https://github.com/pbatard/rufus/releases): Reliable USB Formatting Utility
 - [Balena Etcher](https://github.com/balena-io/etcher) - Flash OS images to SD cards & USB drives, safely and easily.
 - [WinRAR](https://www.win-rar.com/predownload.html?&L=0): The Windows file archiver (zip,rar,7z)

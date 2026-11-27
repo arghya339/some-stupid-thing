@@ -55,7 +55,7 @@ This audio chip is commonly used in many mid-range motherboards
 
 ### OS used
 
-- Sonoma 14
+- macOS 15 (Sequoia)
 
 </details>
 
@@ -122,11 +122,11 @@ python macrecovery.py -b Mac-FFE5EF870D7BA81A -m 00000000000000000 download
 ```py
 python macrecovery.py -b Mac-4B682C642B45593E -m 00000000000000000 download
 ```
-##### [Sonoma (14)](https://apps.apple.com/us/app/macos-sonoma/id6450717509) | Recommended
+##### [Sonoma (14)](https://apps.apple.com/us/app/macos-sonoma/id6450717509) | Discontinued for security updates (Apple ending official support after August 2026)
 ```py
 python macrecovery.py -b Mac-226CB3C6A851A671 -m 00000000000000000 download
 ````
-##### [Sequoia (15)](https://apps.apple.com/us/app/macos-sequoia/id6596773750) | Stable
+##### [Sequoia (15)](https://apps.apple.com/us/app/macos-sequoia/id6596773750) | Stable | Recommended
 ```py
 python macrecovery.py -b Mac-937A206F2EE63C01 -m 00000000000000000 download
 ```
@@ -360,6 +360,9 @@ Required Kexts(Must haves)
 - [WhateverGreen.kext](https://github.com/acidanthera/WhateverGreen/releases) (Required)
 
   Used for graphics patching, DRM fixes, board ID checks, framebuffer fixes, etc; all GPUs benefit from this kext.
+- [RedNavi](https://github.com/Helemen7/RedNavi): Native macOS driver for AMD RDNA 3 GPUs (Radeon RX 7800 XT).
+- [nvidia-macos-driver](https://github.com/nullmoth/nvidia-macos-driver): Metal driver for NVIDIA GeForce cards (GTX 16XX & RTX 30/40/50 series) on macOS 15 (Sequoia).
+- [WhateverXe](https://github.com/b00t0x/WhateverXe): Apple graphics drivers for Intel Alder Lake (intel 12th-gen cpu) & Raptor Lake (intel 13/14th-gen cpu) integrated GPUs.
 
 - [RadeonSensor.kext](https://github.com/ChefKissInc/RadeonSensor/releases) (Recommended): Used for monitoring GPU temperature on AMD GPU systems. Requires RadeonSensor from the same repository. Requires macOS 11 or newer.
 
@@ -631,14 +634,17 @@ Requires OS X 10.11 or newer.
 
 - [WirelessUSBAdapter.kext](https://github.com/chris1111/Wireless-USB-Big-Sur-Adapter): [see](https://github.com/chris1111/Wireless-USB-Big-Sur-Adapter?tab=readme-ov-file#support-drivers-adapter) supported Wireless USB Adapter list (ie. TPLink Archer T2U NANO, DLink DWA131E 92EU, Realtek RTL8812BU).
 
+- [SimpleMtkWlan](https://github.com/flxxxxddd/SimpleMtkWlan/releases/latest): Wi-Fi for MediaTek MT7921 / MT7921K (AMD RZ608). + [SimpleMtkBtFw](https://github.com/flxxxxddd/SimpleMtkBtFw/releases/latest): Bluetooth for MediaTek MT7921 / MT7921K (AMD RZ608).
 - [MediatekWiFi.kext](https://github.com/chris1111/D-LinkUtility-Package/releases): MediatekWiFi.kext for MT7601, MT7610, MT7621U.
 
+- [AirPort_RTW89](https://github.com/FranciumOS-org/Airport_RTW89): Native Wi-Fi on macOS for Realtek rtw89 PCIe cards.
 - [RealtekWiFi.kext](https://github.com/chris1111/Wireless-USB-Big-Sur-Adapter/releases): [see](https://github.com/chris1111/Wireless-USB-Big-Sur-Adapter?tab=readme-ov-file#support-drivers-adapter) supported Realtek WiFi chipset list (ie. RTL8811AU, RTL8812AU, RTL8812BU, RTL8812AU-VL, RTL8812AU-VN, RTL8812AU-VS, RTL8814AU)
 
   
 intel WiFi and Bluetooth kext:
 
-- [AirportItlwm.kext / itlwm.kext](https://github.com/OpenIntelWireless/itlwm/releases) (Recommended): Adds support for a large variety of INTEL WIRELESS cards and works natively in recovery
+- [itlwm](https://github.com/laobamac/itlwm/releases/tag/v2.4.0-alpha): Intel Wi-Fi Drivers for macOS 15 (Sequoia), 26 (Tahoe).
+- [AirportItlwm.kext / itlwm.kext](https://github.com/OpenIntelWireless/itlwm/releases) (Recommended for macOS 14 and earlier): Adds support for a large variety of INTEL WIRELESS cards and works natively in recovery
 - +[HeliPort.dmg](https://github.com/OpenIntelWireless/HeliPort/releases) (Recommended): Intel WiFi Client for `itlwm`
 
 > [!NOTE]
@@ -3284,7 +3290,7 @@ Developer Tools
 - [GitHub Desktop](https://github.com/desktop/desktop/releases/latest) - Simple collaboration from your desktop. [GitHub Desktop for Linux](https://github.com/shiftkey/desktop/releases)/[GitHub Mobile for Android](https://play.google.com/store/apps/details?id=com.github.android)/[GitHub Mobile for iOS](https://apps.apple.com/us/app/github/id1477376905)
 - [Xcode](https://apps.apple.com/us/app/xcode/id497799835?mt=12): Create great applications for Mac, iPhone, iPad, Apple TV, Apple Watch and Apple Vision Pro.
 - [Xcode versions](https://developer.apple.com/support/xcode/) + [Xcode Download](https://developer.apple.com/download/all/?q=Xcode)
-- [Xcode for macOS Sonoma 14](https://developer.apple.com/download/all/?q=Xcode%2016.2)
+- [Xcode for macOS 15 (Sequoia)](https://developer.apple.com/download/all/?q=Xcode%2026.3)
 - [Command Line Tools for Xcode](https://developer.apple.com/download/all/?q=Command%20Line%20Tools%20for%20Xcode):
   ```sh
   pkgutil --pkg-info=com.apple.pkg.CLTools_Executables | grep version | awk '{print $2}' || brew config | grep "CLT" | awk '{print $2}'
@@ -3296,14 +3302,18 @@ Developer Tools
 - [iSimulator](https://github.com/wigl/iSimulator/releases): a GUI utility to control the Simulator, and manage the app installed on the simulator.
 - [Android Studio](https://developer.android.com/studio): official Integrated Development Environment (IDE) for Android app development.
 - [android-platfrom-tool](https://formulae.brew.sh/cask/android-platform-tools#default): Google tool that allows you to use ADB commands for Android devices.
-- [JDK](https://formulae.brew.sh/formula/openjdk#default): Java Development Kit
+- [JDK](https://www.oracle.com/in/java/technologies/downloads/): Java Development Kit
+  ```sh
+  sudo port -N install openjdk21  # Install jdk v21 using macports
+  grep -qF 'JAVA_HOME="/Library/Java/JavaVirtualMachines/jdk-21-macports.jdk/Contents/Home"' ~/.zshrc || { echo 'export JAVA_HOME="/Library/Java/JavaVirtualMachines/jdk-21-macports.jdk/Contents/Home"' >> ~/.zshrc && source ~/.zshrc; }  # Add java 21 home path to zsh source file & reload it
+  ```
 - [jadx](https://github.com/skylot/jadx#install): Java decompiler
   ```sh
-  brew install openjdk@21  # install jdk v21 using homebrew
-  jdk="openjdk@21"; grep -q "export PATH=\"/usr/local/opt/$jdk/bin:\$PATH\"" ~/.zshrc 2>/dev/null || echo "export PATH=\"/usr/local/opt/$jdk/bin:\$PATH\"" >> ~/.zshrc  # add java binary path to zsh source file
-  grep -qF 'JAVA_HOME="/usr/local/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home"' ~/.zshrc || echo 'export JAVA_HOME="/usr/local/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home"' >> ~/.zshrc && source ~/.zshrc  # add java 21 home path to zsh source file
-  brew install jadx  # install jadx using brew
-  jadx-gui  # launch JavaFx power jadx GUI
+  dlUrl=$(curl -sL https://api.github.com/repos/skylot/jadx/releases/latest | jq -r '.assets[] | select(.name | test("jadx-gui-.*-mac-x86_64\\.dmg")) | .browser_download_url')
+  curl -L --progress-bar -C - -o $HOME/Downloads/$(basename $dlUrl) $dlUrl  # Download jadx-gui
+  cp -R ~/Downloads/$(basename $dlUrl) /Applications/ 2>/dev/null && rm -f ~/Downloads/$(basename $dlUrl)  # Install jadx-gui
+  sudo xattr -d com.apple.quarantine /Applications/jadx-gui.app/Contents/MacOS/jadx-gui && /Applications/jadx-gui.app/Contents/MacOS/jadx-gui --version  # Check jadx-gui version
+  /Applications/jadx-gui.app/Contents/MacOS/jadx-gui  # Launch JavaFx power jadx GUI from Terminal
   ```
 - [apktool](https://formulae.brew.sh/formula/apktool#default): Tool for reverse engineering 3rd party, closed, binary Android apps
 - [jd-gui](https://github.com/java-decompiler/jd-gui/releases): A standalone Java Decompiler GUI.
@@ -3312,8 +3322,13 @@ Developer Tools
 
 Downloader
 
+- [MacPorts](https://github.com/macports/macports-base/releases/latest): Installing, and upgrading macOS software package from command-line. + [port command](https://guide.macports.org/#using)
 - [Homebrew](https://brew.sh/): Another Package Manager for macOS.
-  - [Xcode Releases](https://developer.apple.com/support/xcode/) + [Additional tools](https://developer.apple.com/download/all/?q=16.2)
+  <details><summary>
+  Use brew
+  </summary>
+
+  - [Xcode Releases](https://developer.apple.com/support/xcode/) + [Additional tools](https://developer.apple.com/download/all/?q=26.3)
   - Install brew for intel mac:
     [brew v6.0.22](https://github.com/Homebrew/brew/releases/tag/6.0.22)
     ```
@@ -3370,6 +3385,7 @@ Downloader
     ```
     /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/uninstall.sh)"
     ```
+  </details>
 - [App Downloader](https://github.com/yep/app-downloader/releases) - Easily search and download macOS apps from the homebrew
 - [Cakebrew](https://github.com/brunophilipe/Cakebrew/releases): Manage your Homebrew
 - [yt-dlp](https://github.com/arghya339/ytdl): command-line audio/video downloader
@@ -3384,6 +3400,14 @@ Education
 Emulator
 
 - [qemu](https://formulae.brew.sh/formula/qemu): Generic machine emulator and virtualizer.
+  <details><summary>
+  Install Android-x86 on macOS using qemu
+  </summary>
+
+  - Install qemu:
+    ```
+    sudo port -N install qemu
+    ```
   - check the qemu binary version:
     ```
     /usr/local/Cellar/qemu/9.2.2/bin/qemu-system-x86_64 --version
@@ -3405,7 +3429,32 @@ Emulator
     qemu-system-x86_64 -cdrom /path/to/your.iso -boot d -m 2G
     ```
     - `qemu-system-x86_64`: qemu binary for x86_64 arch; `-cdrom`: Specifies the path to your iso file; `-boot d`: Tells qemu to boot from the cdrom (the iso file); `-m 2G`: Allocates 2GB of RAM to the virtual machine. You can adjust this based on your system's available memory.
+  </details>
 - [UTM](https://GitHub.com/utmapp/UTM): full featured system emulator and virtual machine host for iOS and macOS, run Windows, Linux on your Mac.
+- [android-lineage-qemu](https://github.com/jqssun/android-lineage-qemu): LineageOS for QEMU Virtual Machines.
+  <details><summary>
+  Install Latest LineageOS on Intel mac
+  </summary>
+
+  - Download & Install [UTM](https://GitHub.com/utmapp/UTM/releases/latest)
+  - Download & Unzip [UTM-VM-lineage-*-jqssun-virtio_x86_64.zip](https://github.com/jqssun/android-lineage-qemu/releases/latest) file. You will get a `LineageOS_on_x86_64.utm` file. Double-click it or drag it into the UTM application window to import the virtual machine.
+  - Save changes the `virtio-gpu-gl-pci (GPU Supported)` -> `virtio-gpu-pci` from `UTM` > `LineageOS on x86_64` > `Settings` > `Display` > `Hardware` > `Emulated Display Card`.
+  - Save changes the `Emulated VLAN` -> `Shared Network` from `UTM` > `LineageOS on x86_64` > `Settings` > `Network` > `Hardware` > `Network Mode`.
+  - Select the imported VM in UTM and press the Play button to start it. The system should boot into LineageOS.
+  - Enable `Developer options` by taping on `Build number` exactly 7 times from LineageOS > settings > About phone > Device identifiers.
+  - Enable `USB debugging` from LineageOS > settings > System > Developer options > Debugging.
+  - Check the `IP address` in LineageOS > settings > About phone > Device identifiers > IPv4 (second one)
+  - adb connect IP:Port like `adb connect 192.168.64.2:5555`
+  - A pop-up will appear on the Android screen asking to `Allow USB debugging?` with an RSA key fingerprint. Check `Always allow from this computer` & tap `Allow`.
+  - Download and install [Magisk](https://github.com/topjohnwu/Magisk/releases/latest) `adb install ~/Downloads/Magisk-v*.apk`
+  - Download [boot_x86_64.img](https://github.com/jqssun/android-lineage-qemu/releases/latest)
+  - `adb push $HOME/Downloads/boot_x86_64.img /sdcard/Download/`
+  - Open Magisk > Install > Patch firmware / image > Select from storage > Download > boot_x86_64.img > Select.
+  - `adb pull /sdcard/Download/magisk_patched-*.img ~/Downloads`
+  - Enter fastbootd: `adb reboot fastboot` / Boot into `LineageOS Recovery` or `adb reboot recovery` > select `Advanced` > then `Enter fastboot`.
+  - `fastboot -s tcp:192.168.64.2 flash boot ~/Downloads/magisk_patched-*.img` > `fastboot -s tcp:192.168.64.2 reboot`.
+  - `adb connect 192.168.64.2:5555` then Open Magisk > `Superuser` > Click `+` (plus) button > Check `Shell (com.android.shell)` then > `adb shell su -c "id"`
+  </details>
 - [VirtualBox](https://www.virtualbox.org/wiki/Downloads): Powerful open source virtualization for runing Windows, Linux on your Mac.
 
   iso:
@@ -3426,6 +3475,7 @@ Emulator
 - [Dolphin Emulator](https://dolphin-emu.org/download/): emulator for two recent Nintendo video game(GameCube and Wii) consoles
 - [OpenEmu](https://github.com/OpenEmu/OpenEmu/releases): Retro video game emulation for macOS
 - [MiniSim](https://github.com/okwasniewski/MiniSim/releases) - MacOS menu bar app for launching iOS and Android emulators.
+- [shadPS4](https://github.com/shadps4-emu/shadPS4/releases): PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++.
 
 Entertainment
 
@@ -3457,6 +3507,7 @@ IDE
   - [continue](https://github.com/continuedev/continue): Create, share, and use custom AI code assistants with this open-source IDE extensions.
 - [vscodium](https://github.com/VSCodium/vscodium/releases): VS Code without MS branding/telemetry/licensing
 - [IntelliJ IDEA Community Edition](https://github.com/JetBrains/intellij-community/releases): The IDE for Java and Kotlin enthusiasts.
+- [OpenIDEA](https://github.com/l0ng-ai/openidea/releases): IntelliJ IDEA rebuilt in Rust.
 - [macdown](https://github.com/MacDownApp/macdown/releases): Open source Markdown editor for macOS.
 - [MarkText](https://github.com/marktext/marktext/releases): A simple and elegant cross-platfrom markdown editor
 
@@ -3466,8 +3517,10 @@ Lifestyle
 
 Music
 
-- [Kaset](https://github.com/sozercan/kaset): A native macOS 15+ YouTube Music client built with Swift and SwiftUI. + [uBlock Origin Lite](https://apps.apple.com/app/ublock-origin-lite/id6745342698)
-- [YouTube Music](https://github.com/th-ch/youtube-music/releases/latest): (`Adblocker` plugin rename to `Do Not Track` and disabled by default) YouTube Music Desktop App bundled with custom plugins (and built-in ad blocker / downloader)
+- [Kaset](https://github.com/sozercan/kaset/releases/latest): A native macOS YouTube Music client built with Swift and SwiftUI. + [uBlock Origin Lite](https://github.com/uBlockOrigin/uBOL-home/releases/latest) + [SponsorBlock](https://github.com/ajayyy/SponsorBlock/releases/latest)
+- [ytm-rs](https://github.com/grapedjuice/ytm-rs/releases): Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust.
+- [Metrolist KMP](https://github.com/MetrolistGroup/Metrolist): Material Design YouTube Music client for Android, iOS and desktop.
+- [YouTube Music](https://github.com/th-ch/pear-desktop/releases/latest): (`Adblocker` plugin rename to `Do Not Track` and disabled by default) YouTube Music Desktop App bundled with custom plugins (and built-in ad blocker / downloader)
 - [spotube](https://github.com/KRTirtho/spotube/releases): Open source Spotify client
 - [aural](https://github.com/kartik-venugopal/aural-player): audio player
 - [museeks](https://github.com/martpie/museeks/releases): A simple, clean and cross-platform music player
@@ -3517,6 +3570,7 @@ Player
 
 Productivity
 
+- [ArtCraft](https://github.com/storytold): Open Source Creativity Tools.
 - [Super Productivity](https://apps.apple.com/in/app/super-productivity/id1482572463): Free and open source advanced todo list app.
 - [Microsoft To Do](https://apps.apple.com/in/app/microsoft-to-do/id1274495053): Capture Tasks & Set Reminders.
 - [Microsoft Office](https://formulae.brew.sh/cask/microsoft-office): OneDrive, Microsoft Excel, Microsoft Word, Microsoft OneNote, Microsoft PowerPoint, Microsoft Outlook, Defender. + [Microsoft-Office-For-MacOS](https://github.com/alsyundawy/Microsoft-Office-For-MacOS/releases): Activited Microsoft Office For MacOS.

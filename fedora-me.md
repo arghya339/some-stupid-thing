@@ -49,6 +49,7 @@ Emulator
 - [VirtualBox](https://www.virtualbox.org/wiki/Linux_Downloads): Powerful open source virtualization for runing Linux on your Windows.
 - [Waydroid](https://github.com/waydroid/waydroid): install: [sudo dnf install waydroid -y](https://docs.waydro.id/usage/install-on-desktops#fedora); [start adb](https://docs.waydro.id/faq/using-adb-with-waydroid)
 - [Genymotion](https://www.genymotion.com/product-desktop/download/): Android Emulator. install: `chmod +x $HOME/Downloads/genymotion-*-linux_x64.run && $HOME/Downloads/genymotion-*-linux_x64.run`
+- [shadPS4](https://github.com/shadps4-emu/shadPS4/releases): PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++.
 
 Entertainment
 - [FreeTube](https://flathub.org/en/apps/io.freetubeapp.FreeTube): feature-rich and user-friendly YouTube client with a focus on privacy.
@@ -69,11 +70,13 @@ IDE
 - [VS Code](https://flathub.org/en/apps/com.visualstudio.code): powerfull ide + [Code Runner](https://marketplace.visualstudio.com/items?itemName=formulahendry.code-runner)
 - [VSCodium](https://flathub.org/en/apps/com.vscodium.codium): VS Code without MS branding/telemetry/licensing
 - [IntelliJ IDEA CE](https://flathub.org/en/apps/com.jetbrains.IntelliJ-IDEA-Community): Integrated Development Environment (IDE) for professional development in Java and Kotlin.
+- [OpenIDEA](https://github.com/l0ng-ai/openidea/releases): IntelliJ IDEA rebuilt in Rust.
 - [MarkText](https://github.com/marktext/marktext/releases): A simple and elegant cross-platfrom markdown editor
 
 Music
-- [YouTube Music](https://github.com/th-ch/youtube-music/releases/latest): [Outdated](https://github.com/pear-devs/pear-desktop/discussions/4398) YouTube Music Desktop App bundled with custom plugins (and built-in ad blocker / downloader)
-- [YouTube Music Fork](https://github.com/michei69/pear-desktop/releases/tag/v3.11.11)
+- [ytm-rs](https://github.com/grapedjuice/ytm-rs/releases): Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust.
+- [Metrolist KMP](https://github.com/MetrolistGroup/Metrolist): Material Design YouTube Music client for Android, iOS and desktop.
+- [YouTube Music](https://github.com/th-ch/pear-desktop/releases/latest): (`Adblocker` plugin rename to `Do Not Track` and disabled by default) YouTube Music Desktop App bundled with custom plugins (and built-in ad blocker / downloader)
 - [Museeks](https://github.com/martpie/museeks/releases): A simple, clean, and cross-platform music player.
 
 Navigation
@@ -94,6 +97,7 @@ Personalisation
   - [dash-to-dock](https://github.com/micheleg/dash-to-dock)
   - [Blur my Shell](https://github.com/aunetx/blur-my-shell)
   - [Vitals](https://github.com/corecoding/Vitals): Linux system monitor in your menu bar
+  - [Global Menu for GNOME](https://github.com/ShiroOSL/global-menu-for-gnome): A global application menu inspired by the macOS desktop experience for GNOME Shell.
   - [GSConnect](https://github.com/GSConnect/gnome-shell-extension-gsconnect)
   ```sh
   gsettings set org.gnome.desktop.wm.preferences button-layout 'appmenu:minimize,maximize,close'  # show gnome app all menu buttons
@@ -110,6 +114,7 @@ Player
 - [VLC](https://flathub.org/en/apps/org.videolan.VLC): free and open source cross-platform multimedia player
 
 Productivity
+- [ArtCraft](https://github.com/storytold): Open Source Creativity Tools.
 - [Kuro](https://github.com/davidsmorais/kuro/releases/latest): [Microsoft ToDo](https://to-do.office.com/tasks/) desktop client for Linux.
 - [Super Productivity](https://flathub.org/en/apps/com.super_productivity.SuperProductivity): Free and open source advanced todo list app.
 - [LibreOffice](https://flathub.org/en/apps/org.libreoffice.LibreOffice): free and powerful office suite, Alternative to Microsoft Office
